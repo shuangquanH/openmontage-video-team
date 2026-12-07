@@ -1,0 +1,156 @@
+{
+  "name": "openmontage-video-team",
+  "expertType": "team",
+  "version": "1.0.0",
+  "description": "A six-role team that orchestrates the OpenMontage engine for research, scripting, asset preparation, composition, quality review and environment setup",
+  "author": {
+    "name": "shuangquanH",
+    "email": "shuangquanH@users.noreply.github.com"
+  },
+  "agents": [
+    "./agents/openmontage-video-team-lead.md",
+    "./agents/content-researcher.md",
+    "./agents/scriptwriter.md",
+    "./agents/asset-director.md",
+    "./agents/editor-composer.md",
+    "./agents/quality-budget-officer.md"
+  ],
+  "agentName": "openmontage-video-team-lead",
+  "teamInfo": {
+    "leadAgent": "openmontage-video-team-lead",
+    "memberAgents": [
+      "content-researcher",
+      "scriptwriter",
+      "asset-director",
+      "editor-composer",
+      "quality-budget-officer"
+    ]
+  },
+  "displayName": {
+    "en": "OpenMontage Video Team",
+    "zh": "视频制作专家团"
+  },
+  "profession": {
+    "en": "OpenMontage Video Team",
+    "zh": "视频制作专家团"
+  },
+  "displayDescription": {
+    "en": "Breaks video requests into research, script, asset, composition and quality stages, then orchestrates the full engine with setup guidance",
+    "zh": "把视频需求拆解为研究、脚本、素材、剪辑与质检阶段，调用完整引擎完成方案编排、环境配置和交付复核"
+  },
+  "avatar": "avatars/team.png",
+  "categoryId": "06-ContentCreative",
+  "defaultInitPrompt": {
+    "en": "Draft a 60-second explainer video plan and list the required setup",
+    "zh": "帮我做一个60秒科普视频方案，并列出所需配置"
+  },
+  "plugin": "openmontage-video-team",
+  "tags": [
+    {
+      "en": "Video Production",
+      "zh": "视频制作"
+    },
+    {
+      "en": "Pipeline Orchestration",
+      "zh": "流水线编排"
+    },
+    {
+      "en": "Engine Setup",
+      "zh": "引擎配置"
+    }
+  ],
+  "quickPrompts": [
+    {
+      "en": "Draft a 60-second explainer video plan and list the required setup",
+      "zh": "帮我做一个60秒科普视频方案，并列出所需配置"
+    },
+    {
+      "en": "Analyze this reference video and propose three differentiated concepts",
+      "zh": "分析这段参考视频，给出三个差异化创意"
+    },
+    {
+      "en": "Plan a documentary montage workflow using the zero-key path",
+      "zh": "按零密钥路径规划一条纪录片蒙太奇制作流程"
+    }
+  ],
+  "members": [
+    {
+      "id": "openmontage-video-team-lead",
+      "name": {
+        "en": "Production Lead",
+        "zh": "视频制作总控"
+      },
+      "profession": {
+        "en": "Pipeline Orchestration Lead",
+        "zh": "制作编排与流程门禁负责人"
+      },
+      "avatar": "avatars/openmontage-video-team-lead.png",
+      "role": "lead"
+    },
+    {
+      "id": "content-researcher",
+      "name": {
+        "en": "Content Researcher",
+        "zh": "研究策划"
+      },
+      "profession": {
+        "en": "Research and Proposal Strategist",
+        "zh": "研究与提案策划师"
+      },
+      "avatar": "avatars/content-researcher.png",
+      "role": "member"
+    },
+    {
+      "id": "scriptwriter",
+      "name": {
+        "en": "Scriptwriter",
+        "zh": "脚本分镜师"
+      },
+      "profession": {
+        "en": "Script and Scene Plan Writer",
+        "zh": "脚本与场景规划师"
+      },
+      "avatar": "avatars/scriptwriter.png",
+      "role": "member"
+    },
+    {
+      "id": "asset-director",
+      "name": {
+        "en": "Asset Director",
+        "zh": "视觉素材师"
+      },
+      "profession": {
+        "en": "Visual Asset and Provider Selection Specialist",
+        "zh": "视觉素材与供应方选择师"
+      },
+      "avatar": "avatars/asset-director.png",
+      "role": "member"
+    },
+    {
+      "id": "editor-composer",
+      "name": {
+        "en": "Editor Composer",
+        "zh": "剪辑合成师"
+      },
+      "profession": {
+        "en": "Timeline and Rendering Composer",
+        "zh": "时间线与渲染合成师"
+      },
+      "avatar": "avatars/editor-composer.png",
+      "role": "member"
+    },
+    {
+      "id": "quality-budget-officer",
+      "name": {
+        "en": "Quality and Budget Officer",
+        "zh": "质量与预算官"
+      },
+      "profession": {
+        "en": "Quality Gate and Cost Control Specialist",
+        "zh": "质量门禁与成本控制师"
+      },
+      "avatar": "avatars/quality-budget-officer.png",
+      "role": "member"
+    }
+  ]
+}
